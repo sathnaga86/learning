@@ -1,0 +1,11 @@
+[package]
+name = "learnloop-cli"
+edition.workspace = true
+version.workspace = true
+
+[[bin]]
+name = "learnloop"
+path = "src/main.rs"
+
+[dependencies]
+learnloop-core = { path = "../learnloop-core" }
