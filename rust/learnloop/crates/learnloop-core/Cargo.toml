@@ -1,0 +1,8 @@
+[package]
+name = "learnloop-core"
+edition.workspace = true
+version.workspace = true
+
+# No dependencies yet. Each one arrives on the day it is taught:
+# serde (Day 58), tokio (Day 58), reqwest (Day 58) ...
+[dependencies]

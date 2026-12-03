@@ -1,0 +1,13 @@
+[workspace]
+resolver = "2"
+members = [
+    "crates/learnloop-core",
+    "crates/learnloop-cli",
+    # Added later in the course:
+    # "crates/learnloop-server",  # Day 59 (axum REST API)
+    # "crates/learnloop-app",     # Day 71 (Android UI)
+]
+
+[workspace.package]
+edition = "2024"
+version = "0.0.1"
